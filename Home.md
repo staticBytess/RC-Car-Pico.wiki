@@ -5,7 +5,7 @@ Here is what the final model looks like:
 
 The components consisted of:
 - 1x Raspberry Pi Pico W
-- 1x I2C Display*
+- 1x I2C Display**
 - 1x USB Portable Charger
 - 2x 9v Batteries
 - 2x Motor Drivers
