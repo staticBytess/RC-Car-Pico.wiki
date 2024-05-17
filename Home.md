@@ -13,4 +13,4 @@ The components consisted of:
 
 Cardboard was used for the frame, with zip-ties and velcro-straps to hold everything down.
 
-* The Pico does not pull enough power on its own, which would cause the portable charger to shut down. My workaround was to connect a spare LCD display to ensure enough power was being drawn to not trigger a shut down.
+** The Pico does not pull enough power on its own, which would cause the portable charger to shut down. My workaround was to connect a spare LCD display to ensure enough power was being drawn to not trigger a shut down.
